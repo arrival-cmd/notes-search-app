@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>课堂笔记搜索小工具</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <footer class="app-footer">仅供个人学习使用</footer>
+  <main class="app">
+    <header class="app-header">
+      <h1>课堂笔记搜索</h1>
+      <p>输入关键词，快速定位你的课堂笔记</p>
+    </header>
+
+    <section class="search-panel">
+      <label class="search-label" for="searchInput">搜索笔记</label>
+      <input
+        id="searchInput"
+        class="search-input"
+        type="search"
+        placeholder="试试搜索「函数」或「光合作用」"
+        autocomplete="off"
+      >
+      <p id="resultCount" class="result-count" aria-live="polite"></p>
+    </section>
+
+    <section class="results-panel">
+      <h2 class="visually-hidden">搜索结果</h2>
+      <ul id="resultList" class="notes-list"></ul>
+    </section>
+  </main>
+
+  <script src="js/notes.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>
